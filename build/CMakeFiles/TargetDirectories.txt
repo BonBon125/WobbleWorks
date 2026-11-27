@@ -1,3 +1,0 @@
-/home/ron/dev/cpp-dev/physics-sandbox/build/CMakeFiles/sandbox.dir
-/home/ron/dev/cpp-dev/physics-sandbox/build/CMakeFiles/edit_cache.dir
-/home/ron/dev/cpp-dev/physics-sandbox/build/CMakeFiles/rebuild_cache.dir
